@@ -2,8 +2,11 @@
 
 <!-- HACK: Temporarily removed trader entry for IZYgunT5HeavyWeaponM2flameThrower and ammo762mmExplosiveFragmentations -->
 
-<!-- 2026-11-19: re-enabled -->
+<!-- 2026-11-19: re-enabled IZYgunT5HeavyWeaponM2flameThrower-->
 
 <!-- <remove xpath="/traders/trader_item_groups/trader_item_group/item[@name='IZYgunT5HeavyWeaponM2flameThrower' or @name='ammo762mmExplosiveFragmentations']"/> -->
+
+
+<remove xpath="/traders/trader_item_groups/trader_item_group/item[@name='ammo762mmExplosiveFragmentations']"/>
 
 </RamblingMan>

@@ -12,8 +12,11 @@ Add tags="ammo762mm" to small, medium and large 5.56mm ammo groups.
 	
 <!-- HACK: Temporarily remove IZYgunT5HeavyWeaponM2flameThrower and ammo762mmExplosiveFragmentations from loot -->
 
-<!-- 2026-11-19: re-enabled -->
+<!-- 2026-11-19: re-enabled IZYgunT5HeavyWeaponM2flameThrower -->
 
 <!-- <remove xpath="/lootcontainers/lootgroup/item[@name='IZYgunT5HeavyWeaponM2flameThrower' or @name='ammo762mmExplosiveFragmentations']"/> -->
+
+<remove xpath="/lootcontainers/lootgroup/item[@name='ammo762mmExplosiveFragmentations']"/>
+
 
 </RamblingMan>

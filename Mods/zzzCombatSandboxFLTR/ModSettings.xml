@@ -136,16 +136,16 @@
 <Category name="ItemGroups" displayKey="uiItemGroups" tooltipKey="tipItemGroups">
 <Description key="tipItemGroups" />
 
-<!-- <Switch name="KickAllFirearms" displayKey="uiKickAllFirearms" tooltipKey="tipKickAllFirearms" defaultValue="Kick On" leftValue="Kick Off" rightValue="Kick On" /> -->
+<!-- <Switch name="KickAllFirearms" displayKey="uiKickAllFirearms" tooltipKey="tipKickAllFirearms" defaultValue="Kick Off" leftValue="Kick Off" rightValue="Kick On" /> -->
 
-	<Switch name="KickAllFirearms" displayKey="uiKickAllFirearms" type="string"  defaultValue="Kick On">
+	<Switch name="KickAllFirearms" displayKey="uiKickAllFirearms" type="string"  defaultValue="Kick Off">
 		<Description key="tipKickAllFirearms" />
 		<Buttons left="Kick Off" right="Kick On" />
 	</Switch>
 
-<!-- <Switch name="KickAllBows" displayKey="uiKickAllBows" tooltipKey="tipKickAllBows" defaultValue="Kick On" leftValue="Kick Off" rightValue="Kick On" /> -->
+<!-- <Switch name="KickAllBows" displayKey="uiKickAllBows" tooltipKey="tipKickAllBows" defaultValue="Kick Off" leftValue="Kick Off" rightValue="Kick On" /> -->
 
-	<Switch name="KickAllBows" displayKey="uiKickAllBows" type="string"  defaultValue="Kick On">
+	<Switch name="KickAllBows" displayKey="uiKickAllBows" type="string"  defaultValue="Kick Off">
 		<Description key="tipKickAllBows" />
 		<Buttons left="Kick Off" right="Kick On" />
 	</Switch>

@@ -1,4 +1,4 @@
-# Flatlander's Combat Sandbox for IZY Classic - version 3.4.0.3.0.1 / 3.4.0.301
+# Flatlander's Combat Sandbox for IZY Classic - version 3.5.0.3.1.0 / 3.5.0.310
 
 ## Overview
 
@@ -29,7 +29,7 @@ In the **1. Weapon Packs** tab you can:
  2. Disable the custom gloves.
  3. Disable each individual weapon pack.
 
-In the **2. Kick Attack** tab you can enable and disable the kick attack for each selected weapon and tool category.
+In the **2. Kick Attack** tab you can enable and disable the kick attack for each selected weapon and tool category. This feature is currently bugged.
 
 In the **3. T4/T5 Weapons** tab you can:
  1. Disable the crafting of T4 weapons.
@@ -68,7 +68,7 @@ In the **6. Misc. Options** tab you can:
 
  - [Gears 8.x.x](https://www.nexusmods.com/7daystodie/mods/4017),
  - [Quartz 10.x.x](https://www.nexusmods.com/7daystodie/mods/2409),
- - 7 Days to Die v3.4.0.
+ - 7 Days to Die v3.5.0.
 
 ## Manual installation
 
@@ -96,7 +96,7 @@ In the **6. Misc. Options** tab you can:
 
  - **Author**: Flat Lander - [GitHub](https://github.com/flatlanderone/) / [Nexus Mods](https://www.nexusmods.com/profile/flatlanderone) / [7daystodiemods.com](https://7daystodiemods.com/profiles/flatlanderone)
   - **Initial release**: 3.0.1.0.0 (2026-07-16)
-  - **This release**: 3.4.0.3.0.1 (2026-11-03)
+  - **This release**: 3.5.0.3.1.0 (2026-12-19)
   
 ## Changelog
 
