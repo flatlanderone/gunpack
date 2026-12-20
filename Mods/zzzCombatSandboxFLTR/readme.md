@@ -29,7 +29,7 @@ In the **1. Weapon Packs** tab you can:
  2. Disable the custom gloves.
  3. Disable each individual weapon pack.
 
-In the **2. Kick Attack** tab you can enable and disable the kick attack for each selected weapon and tool category. This feature is currently bugged.
+In the **2. Kick Attack** tab you can enable and disable the kick attack for each selected weapon and tool category.
 
 In the **3. T4/T5 Weapons** tab you can:
  1. Disable the crafting of T4 weapons.
