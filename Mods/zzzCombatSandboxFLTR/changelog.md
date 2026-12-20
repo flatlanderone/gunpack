@@ -8,15 +8,13 @@ From release 3.2.0.2.0.0 this project adheres to [Semantic Versioning](https://s
 
 ## [Unreleased]
 
-## [3.5.0.3.1.0] - 2026-12-xx
+## [3.5.0.3.1.0] - 2026-12-20
 
 ### Changed
 - Added support for 7 Days To Die 3.5.
 - Re-enabled IZYgunT5HeavyWeaponM2flameThrower in loot and trader inventory.
-
-## Known Issues
-- The Kick Attack is bugged. Disabled by default.
-- The weapon flashlight 
+- The Kick attack is triggered by pressing 'K' on the keyboard.
+- The Kick attack is disabled by default for all weapons.
 
 ## [3.4.0.3.0.1] - 2026-11-03
 

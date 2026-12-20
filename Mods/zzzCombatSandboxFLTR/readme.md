@@ -96,7 +96,7 @@ In the **6. Misc. Options** tab you can:
 
  - **Author**: Flat Lander - [GitHub](https://github.com/flatlanderone/) / [Nexus Mods](https://www.nexusmods.com/profile/flatlanderone) / [7daystodiemods.com](https://7daystodiemods.com/profiles/flatlanderone)
   - **Initial release**: 3.0.1.0.0 (2026-07-16)
-  - **This release**: 3.5.0.3.1.0 (2026-12-19)
+  - **This release**: 3.5.0.3.1.0 (2026-12-20)
   
 ## Changelog
 
