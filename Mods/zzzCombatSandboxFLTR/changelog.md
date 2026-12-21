@@ -8,6 +8,14 @@ From release 3.2.0.2.0.0 this project adheres to [Semantic Versioning](https://s
 
 ## [Unreleased]
 
+## [3.5.0.3.1.1] - 2026-12-20
+
+### Changed
+- Disabled mod slot number fix for IZYgunT4LMGlightmachinegunMG34R and IZYgunT2LMGlightmachinegunRPD if EFTX is loaded.
+
+### Known Issues
+- Mod Slots in Vanilla Weapons/Tools: Do not modify this when EFTX is installed.
+
 ## [3.5.0.3.1.0] - 2026-12-20
 
 ### Changed

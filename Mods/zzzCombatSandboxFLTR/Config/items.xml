@@ -855,8 +855,15 @@ IZYgunT4MarksManRifle556SSMAR15
 
 <!-- Fixed the number of mod slots for level 6 RPD Machine Gun (T2) and Antique Machine Gun (T4). -->
 
-<set xpath="/items/item[@name='IZYgunT4LMGlightmachinegunMG34R' or @name='IZYgunT2LMGlightmachinegunRPD']/effect_group[@name='gunMGT3M60']/passive_effect[@name='ModSlots']/@value">1,2,3,4,5,6</set>
+<!-- Added 2026-12-21 -->
+<!-- Disable mod slot number fix if EFTX is loaded. -->
+<conditional>
+<if cond="mod_loaded('EFTX_Pack_Core') == false">
 
+	<set xpath="/items/item[@name='IZYgunT4LMGlightmachinegunMG34R' or @name='IZYgunT2LMGlightmachinegunRPD']/effect_group[@name='gunMGT3M60']/passive_effect[@name='ModSlots']/@value">1,2,3,4,5,6</set>
+
+</if>
+</conditional>
 <!-- ammoBundle762mmBulletHP now uses the correct custom item icon.
 
 This fixes a vanilla bug described at https://discord.com/channels/243577046616375297/1193195163716173926/1480311761826742382
